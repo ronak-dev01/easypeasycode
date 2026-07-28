@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EasyPeasyCode — Code. Build. Grow.</title>
+<meta name="description" content="Become a developer or grow your business. EasyPeasyCode offers coding courses, career paths, and premium web design services."/>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="font-body antialiased overflow-x-hidden">
+
+<!-- #include nav -->
+<nav id="main-nav" class="bg-luxury-white/80 backdrop-blur-xl font-display fixed top-0 w-full z-50 border-b border-outline-variant/30 shadow-sm">
+  <div class="nav-inner flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+    <a class="text-xl md:text-2xl font-bold text-primary transition-transform active:scale-95" href="index.html">EasyPeasyCode</a>
+    <div class="hidden xl:flex items-center space-x-7">
+      <a class="nav-link active text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="index.html">Home</a>
+      <a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="about.html">About</a>
+      <a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="become-a-developer.html">Become a Developer</a>
+      <a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="grow-your-business.html">Grow Your Business</a>
+      <a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="portfolio.html">Portfolio</a>
+      <a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="internships.html">Internships</a>
+      <a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="success-stories.html">Success Stories</a>
+      <a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="pricing.html">Pricing</a>
+    </div>
+    <div class="hidden xl:flex items-center space-x-4">
+      <a class="text-slate-text hover:text-primary transition-colors duration-300 text-sm font-medium" href="contact.html">Contact</a>
+      <a href="contact.html" class="btn-primary px-6 py-2.5 shadow-sm font-medium text-sm">Start Your Journey</a>
+    </div>
+    <button id="menu-toggle" class="xl:hidden relative w-8 h-8 flex flex-col justify-center items-center gap-[6px] text-primary" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="hamburger-line line-1 block w-6 h-0.5 bg-primary rounded-full"></span>
+      <span class="hamburger-line line-2 block w-6 h-0.5 bg-primary rounded-full"></span>
+      <span class="hamburger-line line-3 block w-6 h-0.5 bg-primary rounded-full"></span>
+    </button>
+  </div>
+  <div id="mobile-menu" class="xl:hidden bg-luxury-white border-t border-outline-variant/30">
+    <div class="flex flex-col px-margin-mobile py-4 space-y-1">
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="index.html">Home</a>
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="about.html">About</a>
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="become-a-developer.html">Become a Developer</a>
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="grow-your-business.html">Grow Your Business</a>
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="portfolio.html">Portfolio</a>
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="internships.html">Internships</a>
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="success-stories.html">Success Stories</a>
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="pricing.html">Pricing</a>
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="contact.html">Contact</a>
+      <a href="contact.html" class="btn-primary px-6 py-3 font-medium mt-2 text-center">Start Your Journey</a>
+    </div>
+  </div>
+</nav>
+<!-- #endinclude -->
+
+<!-- Hero Section -->
+<section class="relative min-h-screen pt-32 pb-16 sm:pb-20 flex items-center justify-center overflow-hidden">
+  <div class="absolute inset-0 w-full h-full -z-10 opacity-30">
+    <canvas id="shader-canvas" style="display:block;width:100%;height:100%"></canvas>
+  </div>
+  <div class="glow-mint top-20 left-10"></div>
+  <div class="glow-sky bottom-20 right-10"></div>
+
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+    <div class="space-y-6 sm:space-y-8 fade-in-up">
+      <h1 class="hero-display font-display text-5xl md:text-display text-primary leading-tight">
+        Code. <span class="text-secondary">Build.</span> Grow.
+      </h1>
+      <h2 class="font-display text-xl sm:text-2xl md:text-headline-md text-on-surface-variant max-w-xl">
+        Become a developer. Launch your career. Build your business.
+      </h2>
+      <p class="text-base sm:text-body-lg text-slate-text max-w-lg">
+        From learning programming to launching premium websites for clients, EasyPeasyCode helps students and businesses grow through modern technology.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 pt-4">
+        <a href="become-a-developer.html" class="btn-primary px-8 py-4 shadow-sm font-medium text-center">Explore Courses</a>
+        <a href="grow-your-business.html" class="btn-outline px-8 py-4 font-medium text-center">Build My Website</a>
+      </div>
+    </div>
+
+    <div class="relative fade-in-up delay-200">
+      <div class="hero-mockup relative w-full flex justify-center items-center">
+        <img alt="Floating laptop displaying code and modern web design" class="object-contain w-full h-full drop-shadow-2xl z-10 float-slow" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY4evklnK9vA2F1rMbVLdGZBvfxUg_VX40xnAOcm8Y_B-il3OpYERW4axIQ1hNgcuh9KgOMYfVVwInG-Oi1bVSnHhyrTg3LG6AzSPM9KlO7sCJobPIylbsq0H56fl3mEKJR0QhGR8bUEE9ZXy8W8Ty1oZK4hBDeeAjbxWT-GZchv2MfkRLiA6KxzH3hV8C1wtfNXtf5RGTUqygB_se_5iCXihJ_kPC2-9FIy0aVpz4Tpw1vRD8VFSwDzXqgqpUnVEU2Tnwpb1krzQ"/>
+        <div class="absolute top-6 -left-2 sm:-left-8 glass-card px-4 py-3 rounded-xl z-20 float-med">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-secondary text-2xl" aria-hidden="true">group</span>
+            <div>
+              <p class="font-bold text-primary" data-count-target="5000">0+</p>
+              <p class="text-xs text-slate-text">Students</p>
+            </div>
+          </div>
+        </div>
+        <div class="absolute bottom-10 -right-2 sm:-right-4 glass-card px-4 py-3 rounded-xl z-20 float-fast">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-secondary text-2xl" aria-hidden="true">verified</span>
+            <div>
+              <p class="font-bold text-primary" data-count-target="150">0+</p>
+              <p class="text-xs text-slate-text">Happy Clients</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trusted By -->
+<section class="section-py py-14 sm:py-16 bg-luxury-white border-y border-outline-variant/20">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <p class="text-center text-xs sm:text-sm text-slate-text uppercase tracking-widest mb-8">Trusted by industry leaders</p>
+    <div class="flex flex-wrap justify-center gap-8 sm:gap-12 md:gap-24 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+      <div class="flex items-center gap-2"><span class="material-symbols-outlined text-2xl sm:text-3xl" aria-hidden="true">corporate_fare</span><span class="font-bold text-lg sm:text-xl">TechCorp</span></div>
+      <div class="flex items-center gap-2"><span class="material-symbols-outlined text-2xl sm:text-3xl" aria-hidden="true">domain</span><span class="font-bold text-lg sm:text-xl">InnovateInc</span></div>
+      <div class="flex items-center gap-2"><span class="material-symbols-outlined text-2xl sm:text-3xl" aria-hidden="true">business</span><span class="font-bold text-lg sm:text-xl">GlobalSystems</span></div>
+      <div class="flex items-center gap-2"><span class="material-symbols-outlined text-2xl sm:text-3xl" aria-hidden="true">apartment</span><span class="font-bold text-lg sm:text-xl">FutureBuild</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Choose Your Path -->
+<section class="section-py py-20 sm:py-32 relative">
+  <div class="glow-sky top-1/4 left-0"></div>
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+    <div class="text-center mb-14 sm:mb-20 fade-in-up">
+      <h2 class="font-display text-3xl sm:text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Choose Your Path</h2>
+      <p class="text-base sm:text-body-lg text-slate-text max-w-2xl mx-auto">Whether you're looking to start a new career in tech or scale your business with a premium digital presence.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+      <div class="glass-card rounded-[24px] overflow-hidden group fade-in-up delay-100 p-6 sm:p-8 flex flex-col h-full">
+        <div class="h-48 sm:h-64 rounded-xl mb-6 sm:mb-8 overflow-hidden relative bg-surface-container-low">
+          <img alt="Illustration representing becoming a developer with a graduation cap and code symbols" loading="lazy" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQDLu7mejQKd11LA0wZdsP2ZZlnWGZTbf5ogKQIkPGIlH92P9rn0BdKnaWsuIa-uilcMCyUhPnPDSyUxBzX190eNyoWyznes3_XSAgtBBRF45TZpJ19n1esdRK2pfLaJlZABTDBFrhMmnFu7f2Nvm3WSeoP81StYgItnZkPR4H-OOlMpxXYJzDAxC6ESgDgyMFEpIEi-gREU7gGpN6sMmiE5EKP1Ogkou9g4-THiyaydbqIQMbQCtIccUiJBcPlM53hxClaclPx3s"/>
+        </div>
+        <h3 class="text-xl sm:text-headline-md font-semibold text-primary mb-3 sm:mb-4">Become a Developer</h3>
+        <p class="text-slate-text flex-grow mb-6 sm:mb-8 text-sm sm:text-base">Master modern programming languages, frameworks, and tools. From absolute beginner to career-ready professional.</p>
+        <a class="inline-flex items-center text-secondary font-bold hover:gap-3 transition-all" href="become-a-developer.html">
+          Explore Learning Paths <span class="material-symbols-outlined ml-1" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+      <div class="glass-card rounded-[24px] overflow-hidden group fade-in-up delay-200 p-6 sm:p-8 flex flex-col h-full">
+        <div class="h-48 sm:h-64 rounded-xl mb-6 sm:mb-8 overflow-hidden relative bg-surface-container-low">
+          <img alt="Illustration representing business growth with a rocket launching from a laptop" loading="lazy" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlnWdcX2mqB6F9BCDKr09l0xAtUaf5mEz7_QoNrJCpTQUxg8w8lY6Xst96XR94gIIddJgw_tDR8-9d-o7NcmzTHlCQqVJbmxp7fgbt7fipnLQvEC3yUKsKGAG0hBeQmozljO9F5blnzLJfpYxlH3P0VbTPFp9uVfUeXWv4ZR45cner7mWA53zu2y0Qrk-JX5X-Gkr33xbJwrKdua1CG7-BYAGsQTmlH8v6JW090zqPu8mpj72MIzdf9CMy0p7lb5738pi26N2B5Ng"/>
+        </div>
+        <h3 class="text-xl sm:text-headline-md font-semibold text-primary mb-3 sm:mb-4">Grow Your Business</h3>
+        <p class="text-slate-text flex-grow mb-6 sm:mb-8 text-sm sm:text-base">Elevate your brand with ultra-premium web design, robust e-commerce solutions, and data-driven digital strategies.</p>
+        <a class="inline-flex items-center text-secondary font-bold hover:gap-3 transition-all" href="grow-your-business.html">
+          View Agency Services <span class="material-symbols-outlined ml-1" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- #include footer -->
+<footer class="bg-luxury-white text-primary w-full py-12 sm:py-16 border-t border-outline-variant/20">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+    <div class="col-span-1 sm:col-span-2 space-y-4">
+      <div class="text-xl font-extrabold text-primary">EasyPeasyCode</div>
+      <p class="text-slate-text max-w-sm text-sm sm:text-base">© <span id="year"></span> EasyPeasyCode. Engineering excellence for the next generation.</p>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold">Company</h4>
+      <div class="flex flex-col space-y-2 text-sm sm:text-base">
+        <a class="text-slate-text hover:text-primary transition-colors" href="about.html">About</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold">Legal</h4>
+      <div class="flex flex-col space-y-2 text-sm sm:text-base">
+        <a class="text-slate-text hover:text-primary transition-colors" href="#">Terms of Service</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="#">Privacy Policy</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- #endinclude -->
+
+<button id="back-to-top" aria-label="Back to top" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full flex items-center justify-center opacity-0 pointer-events-none translate-y-4">
+  <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
+</button>
+
+<div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-6 py-3 rounded-[12px] shadow-lg font-medium"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

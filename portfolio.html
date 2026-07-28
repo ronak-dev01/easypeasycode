@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio — EasyPeasyCode</title>
+<meta name="description" content="Browse websites and products designed and built by the EasyPeasyCode agency team."/>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="font-body antialiased overflow-x-hidden">
+<nav id="main-nav" class="bg-luxury-white/80 backdrop-blur-xl font-display fixed top-0 w-full z-50 border-b border-outline-variant/30 shadow-sm">
+  <div class="nav-inner flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+    <a class="text-xl md:text-2xl font-bold text-primary transition-transform active:scale-95" href="index.html">EasyPeasyCode</a>
+    <div class="hidden xl:flex items-center space-x-7">
+      <a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="index.html">Home</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="about.html">About</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="become-a-developer.html">Become a Developer</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="grow-your-business.html">Grow Your Business</a><a class="nav-link active text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="portfolio.html">Portfolio</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="internships.html">Internships</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="success-stories.html">Success Stories</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="pricing.html">Pricing</a>
+    </div>
+    <div class="hidden xl:flex items-center space-x-4">
+      <a class="text-slate-text hover:text-primary transition-colors duration-300 text-sm font-medium" href="contact.html">Contact</a>
+      <a href="contact.html" class="btn-primary px-6 py-2.5 shadow-sm font-medium text-sm">Start Your Journey</a>
+    </div>
+    <button id="menu-toggle" class="xl:hidden relative w-8 h-8 flex flex-col justify-center items-center gap-[6px] text-primary" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="hamburger-line line-1 block w-6 h-0.5 bg-primary rounded-full"></span>
+      <span class="hamburger-line line-2 block w-6 h-0.5 bg-primary rounded-full"></span>
+      <span class="hamburger-line line-3 block w-6 h-0.5 bg-primary rounded-full"></span>
+    </button>
+  </div>
+  <div id="mobile-menu" class="xl:hidden bg-luxury-white border-t border-outline-variant/30">
+    <div class="flex flex-col px-margin-mobile py-4 space-y-1">
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="index.html">Home</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="about.html">About</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="become-a-developer.html">Become a Developer</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="grow-your-business.html">Grow Your Business</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="portfolio.html">Portfolio</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="internships.html">Internships</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="success-stories.html">Success Stories</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="pricing.html">Pricing</a>
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="contact.html">Contact</a>
+      <a href="contact.html" class="btn-primary px-6 py-3 font-medium mt-2 text-center">Start Your Journey</a>
+    </div>
+  </div>
+</nav>
+
+<section class="relative pt-32 pb-16 sm:pb-24 overflow-hidden">
+  <div class="glow-mint top-10 right-0"></div>
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+    <div class="text-center mb-14 sm:mb-16 fade-in-up">
+      <h1 class="text-3xl sm:text-headline-lg-mobile md:text-headline-lg font-display font-bold text-primary mb-4">Portfolio</h1>
+      <p class="text-base sm:text-body-lg text-slate-text max-w-2xl mx-auto">A selection of websites and products we've designed and built for our agency clients.</p>
+    </div>
+
+    <div class="flex flex-wrap justify-center gap-3 mb-12 fade-in-up delay-100">
+      <button class="portfolio-filter active px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="all">All Work</button>
+      <button class="portfolio-filter px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="ecommerce">E-Commerce</button>
+      <button class="portfolio-filter px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="saas">SaaS</button>
+      <button class="portfolio-filter px-5 py-2 rounded-full text-sm font-medium transition-all" data-filter="brand">Branding</button>
+    </div>
+
+    <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      <div class="portfolio-item glass-card rounded-[20px] overflow-hidden group fade-in-up" data-category="ecommerce">
+        <div class="h-44 sm:h-52 bg-surface-container-low overflow-hidden">
+          <img alt="Modern e-commerce storefront for a boutique skincare brand" loading="lazy" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=800&auto=format&fit=crop"/>
+        </div>
+        <div class="p-5 sm:p-6">
+          <span class="inline-block text-xs font-bold uppercase tracking-wide text-secondary mb-2">E-Commerce</span>
+          <h3 class="font-bold text-lg text-primary mb-1">Lumen Skincare</h3>
+          <p class="text-sm text-slate-text">Headless storefront with a 38% lift in checkout conversion.</p>
+        </div>
+      </div>
+      <div class="portfolio-item glass-card rounded-[20px] overflow-hidden group fade-in-up delay-100" data-category="saas">
+        <div class="h-44 sm:h-52 bg-surface-container-low overflow-hidden">
+          <img alt="Dashboard interface for a project management SaaS product" loading="lazy" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop"/>
+        </div>
+        <div class="p-5 sm:p-6">
+          <span class="inline-block text-xs font-bold uppercase tracking-wide text-secondary mb-2">SaaS</span>
+          <h3 class="font-bold text-lg text-primary mb-1">Northflow Analytics</h3>
+          <p class="text-sm text-slate-text">Marketing site + onboarding flow for a B2B data platform.</p>
+        </div>
+      </div>
+      <div class="portfolio-item glass-card rounded-[20px] overflow-hidden group fade-in-up delay-200" data-category="brand">
+        <div class="h-44 sm:h-52 bg-surface-container-low overflow-hidden">
+          <img alt="Brand identity mockup for an independent coffee roastery" loading="lazy" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=800&auto=format&fit=crop"/>
+        </div>
+        <div class="p-5 sm:p-6">
+          <span class="inline-block text-xs font-bold uppercase tracking-wide text-secondary mb-2">Branding</span>
+          <h3 class="font-bold text-lg text-primary mb-1">Foothill Roasters</h3>
+          <p class="text-sm text-slate-text">Full identity system and e-commerce launch for a coffee roastery.</p>
+        </div>
+      </div>
+      <div class="portfolio-item glass-card rounded-[20px] overflow-hidden group fade-in-up" data-category="saas">
+        <div class="h-44 sm:h-52 bg-surface-container-low overflow-hidden">
+          <img alt="Landing page for a fintech budgeting application" loading="lazy" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop"/>
+        </div>
+        <div class="p-5 sm:p-6">
+          <span class="inline-block text-xs font-bold uppercase tracking-wide text-secondary mb-2">SaaS</span>
+          <h3 class="font-bold text-lg text-primary mb-1">Penny Budgeting App</h3>
+          <p class="text-sm text-slate-text">Product site and interactive demo for a personal-finance app.</p>
+        </div>
+      </div>
+      <div class="portfolio-item glass-card rounded-[20px] overflow-hidden group fade-in-up delay-100" data-category="ecommerce">
+        <div class="h-44 sm:h-52 bg-surface-container-low overflow-hidden">
+          <img alt="Online store for a sustainable furniture company" loading="lazy" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=800&auto=format&fit=crop"/>
+        </div>
+        <div class="p-5 sm:p-6">
+          <span class="inline-block text-xs font-bold uppercase tracking-wide text-secondary mb-2">E-Commerce</span>
+          <h3 class="font-bold text-lg text-primary mb-1">Grove & Co Furniture</h3>
+          <p class="text-sm text-slate-text">Custom catalog builder with real-time inventory sync.</p>
+        </div>
+      </div>
+      <div class="portfolio-item glass-card rounded-[20px] overflow-hidden group fade-in-up delay-200" data-category="brand">
+        <div class="h-44 sm:h-52 bg-surface-container-low overflow-hidden">
+          <img alt="Website redesign for a boutique architecture studio" loading="lazy" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop"/>
+        </div>
+        <div class="p-5 sm:p-6">
+          <span class="inline-block text-xs font-bold uppercase tracking-wide text-secondary mb-2">Branding</span>
+          <h3 class="font-bold text-lg text-primary mb-1">Marrow Architecture</h3>
+          <p class="text-sm text-slate-text">Portfolio site rebuild with a case-study driven layout.</p>
+        </div>
+      </div>
+    </div>
+    <p id="portfolio-empty" class="hidden text-center text-slate-text mt-12">No projects in this category yet — check back soon.</p>
+
+    <div class="text-center mt-16 fade-in-up">
+      <a href="contact.html" class="btn-primary px-8 py-4 font-medium inline-block">Start Your Project</a>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-luxury-white text-primary w-full py-12 sm:py-16 border-t border-outline-variant/20">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+    <div class="col-span-1 sm:col-span-2 space-y-4">
+      <div class="text-xl font-extrabold text-primary">EasyPeasyCode</div>
+      <p class="text-slate-text max-w-sm text-sm sm:text-base">© <span id="year"></span> EasyPeasyCode. Engineering excellence for the next generation.</p>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold">Company</h4>
+      <div class="flex flex-col space-y-2 text-sm sm:text-base">
+        <a class="text-slate-text hover:text-primary transition-colors" href="about.html">About</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold">Legal</h4>
+      <div class="flex flex-col space-y-2 text-sm sm:text-base">
+        <a class="text-slate-text hover:text-primary transition-colors" href="#">Terms of Service</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="#">Privacy Policy</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<button id="back-to-top" aria-label="Back to top" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full flex items-center justify-center opacity-0 pointer-events-none translate-y-4">
+  <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
+</button>
+
+<div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-6 py-3 rounded-[12px] shadow-lg font-medium"></div>
+<script src="js/main.js"></script>
+<script src="js/portfolio.js"></script>
+</body>
+</html>

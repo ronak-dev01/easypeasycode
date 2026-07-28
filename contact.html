@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact — EasyPeasyCode</title>
+<meta name="description" content="Get in touch with EasyPeasyCode about courses or agency services."/>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="js/tailwind-config.js"></script>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body class="font-body antialiased overflow-x-hidden">
+<nav id="main-nav" class="bg-luxury-white/80 backdrop-blur-xl font-display fixed top-0 w-full z-50 border-b border-outline-variant/30 shadow-sm">
+  <div class="nav-inner flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+    <a class="text-xl md:text-2xl font-bold text-primary transition-transform active:scale-95" href="index.html">EasyPeasyCode</a>
+    <div class="hidden xl:flex items-center space-x-7">
+      <a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="index.html">Home</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="about.html">About</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="become-a-developer.html">Become a Developer</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="grow-your-business.html">Grow Your Business</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="portfolio.html">Portfolio</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="internships.html">Internships</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="success-stories.html">Success Stories</a><a class="nav-link text-slate-text hover:text-secondary transition-all duration-300 text-sm font-medium" href="pricing.html">Pricing</a>
+    </div>
+    <div class="hidden xl:flex items-center space-x-4">
+      <a class="text-slate-text hover:text-primary transition-colors duration-300 text-sm font-medium" href="contact.html">Contact</a>
+      <a href="contact.html" class="btn-primary px-6 py-2.5 shadow-sm font-medium text-sm">Start Your Journey</a>
+    </div>
+    <button id="menu-toggle" class="xl:hidden relative w-8 h-8 flex flex-col justify-center items-center gap-[6px] text-primary" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="hamburger-line line-1 block w-6 h-0.5 bg-primary rounded-full"></span>
+      <span class="hamburger-line line-2 block w-6 h-0.5 bg-primary rounded-full"></span>
+      <span class="hamburger-line line-3 block w-6 h-0.5 bg-primary rounded-full"></span>
+    </button>
+  </div>
+  <div id="mobile-menu" class="xl:hidden bg-luxury-white border-t border-outline-variant/30">
+    <div class="flex flex-col px-margin-mobile py-4 space-y-1">
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="index.html">Home</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="about.html">About</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="become-a-developer.html">Become a Developer</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="grow-your-business.html">Grow Your Business</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="portfolio.html">Portfolio</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="internships.html">Internships</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="success-stories.html">Success Stories</a><a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="pricing.html">Pricing</a>
+      <a class="py-2.5 text-on-surface hover:text-secondary transition-colors" href="contact.html">Contact</a>
+      <a href="contact.html" class="btn-primary px-6 py-3 font-medium mt-2 text-center">Start Your Journey</a>
+    </div>
+  </div>
+</nav>
+
+<section class="relative pt-32 pb-16 sm:pb-24 overflow-hidden">
+  <div class="glow-mint bottom-0 right-0"></div>
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 sm:gap-16 items-start">
+      <div class="fade-in-up">
+        <h1 class="text-3xl sm:text-headline-lg-mobile md:text-headline-lg font-display font-bold text-primary mb-4">Start Your Journey</h1>
+        <p class="text-base sm:text-body-lg text-slate-text max-w-lg mb-8">Tell us a bit about your goals &mdash; whether it's learning to code or launching your next website &mdash; and we'll get back to you within one business day.</p>
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-secondary" aria-hidden="true">mail</span>
+            <span class="text-slate-text">hello@easypeasycode.com</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-secondary" aria-hidden="true">schedule</span>
+            <span class="text-slate-text">Mon&ndash;Fri, 9am&ndash;6pm</span>
+          </div>
+        </div>
+      </div>
+
+      <form id="contact-form" class="glass-card rounded-[24px] p-6 sm:p-8 space-y-5 fade-in-up delay-100" novalidate>
+        <div>
+          <label for="name" class="block text-sm font-medium text-primary mb-1.5">Full name</label>
+          <input id="name" name="name" type="text" required class="form-field" placeholder="Jane Doe"/>
+          <p class="field-error hidden">Please enter your name.</p>
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium text-primary mb-1.5">Email</label>
+          <input id="email" name="email" type="email" required class="form-field" placeholder="jane@company.com"/>
+          <p class="field-error hidden">Please enter a valid email.</p>
+        </div>
+        <div>
+          <label for="interest" class="block text-sm font-medium text-primary mb-1.5">I'm interested in</label>
+          <select id="interest" name="interest" class="form-field">
+            <option value="courses">Learning to code</option>
+            <option value="services">Building a website</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium text-primary mb-1.5">Message</label>
+          <textarea id="message" name="message" rows="4" required class="form-field" placeholder="Tell us about your goals..."></textarea>
+          <p class="field-error hidden">Please enter a message.</p>
+        </div>
+        <button type="submit" class="btn-primary w-full px-8 py-4 font-medium">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-luxury-white text-primary w-full py-12 sm:py-16 border-t border-outline-variant/20">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+    <div class="col-span-1 sm:col-span-2 space-y-4">
+      <div class="text-xl font-extrabold text-primary">EasyPeasyCode</div>
+      <p class="text-slate-text max-w-sm text-sm sm:text-base">© <span id="year"></span> EasyPeasyCode. Engineering excellence for the next generation.</p>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold">Company</h4>
+      <div class="flex flex-col space-y-2 text-sm sm:text-base">
+        <a class="text-slate-text hover:text-primary transition-colors" href="about.html">About</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-bold">Legal</h4>
+      <div class="flex flex-col space-y-2 text-sm sm:text-base">
+        <a class="text-slate-text hover:text-primary transition-colors" href="#">Terms of Service</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="#">Privacy Policy</a>
+        <a class="text-slate-text hover:text-primary transition-colors" href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<button id="back-to-top" aria-label="Back to top" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full flex items-center justify-center opacity-0 pointer-events-none translate-y-4">
+  <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
+</button>
+
+<div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-6 py-3 rounded-[12px] shadow-lg font-medium"></div>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
